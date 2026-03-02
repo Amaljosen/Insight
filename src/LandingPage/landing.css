@@ -1,0 +1,23 @@
+@layer components {
+  .btn-primary {
+    @apply bg-[#6869AC] text-white px-4 py-2;
+  }
+  .btn-secondary {
+    @apply border-[#6869AC] bg-[#F0F0F7] border text-[#4C4C4C] px-4 py-2;
+  }
+  .border {
+    @apply border-2 border-[#E5EFFF];
+  }
+}
+
+@theme {
+  --color-primary: #6869ac;
+  --color-secondary: #f0f0f7;
+  --color-textdark: #170f49;
+  --color-textlight: #888888;
+  --color-textbright: #ffffff;
+  --color-bright: #ffffff;
+  --color-dark: #000000;
+  --color-red: #d11c16;
+  --color-yellow: #f0b604;
+}
